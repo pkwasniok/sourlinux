@@ -1,3 +1,5 @@
 amd-ucode
 vulkan-radeon
+tlp
+tlp-pd
 
